@@ -1,7 +1,7 @@
 meta:
   engine: 4.2.1
   name: chitin
-  version: 2.0
+  version: 2.0 # Chitin case revision
   author: Scybin
   url: https://github.com/Scybin/chitin
 
@@ -1708,10 +1708,16 @@ cases:
     - what: case
       name: bottom_case_L
       operation: add
-    - what: case
-      name: cover_case_L
+    - what: outline
+      name: cover_L
+      extrude: cover_z - wall_z
       shift: [0, 0, wall_z]
       operation: add
+    - what: outline
+      name: cover_mount_holes_L
+      extrude: cover_z - wall_z
+      shift: [0, 0, wall_z]
+      operation: subtract
 
   full_case_R:
     - what: case
@@ -1720,10 +1726,16 @@ cases:
     - what: case
       name: bottom_case_R
       operation: add
-    - what: case
-      name: cover_case_R
+    - what: outline
+      name: cover_R
+      extrude: cover_z - wall_z
       shift: [0, 0, wall_z]
       operation: add
+    - what: outline
+      name: cover_mount_holes_R
+      extrude: cover_z - wall_z
+      shift: [0, 0, wall_z]
+      operation: subtract
 
   full_case_tb_L:
     - what: case
@@ -1732,10 +1744,26 @@ cases:
     - what: case
       name: bottom_case_L
       operation: add
-    - what: caseax
-      name: cover_case_tb_L
+    - what: outline
+      name: cover_tb_L
+      extrude: cover_z - wall_z
       shift: [0, 0, wall_z]
       operation: add
+    - what: outline
+      name: cover_tb_cut_L
+      extrude: cover_z - wall_z
+      shift: [0, 0, wall_z]
+      operation: subtract
+    - what: outline
+      name: trackball_screw_holes_L
+      extrude: cover_z - wall_z
+      shift: [0, 0, wall_z]
+      operation: subtract
+    - what: outline
+      name: cover_mount_holes_tb_L
+      extrude: cover_z - wall_z
+      shift: [0, 0, wall_z]
+      operation: subtract
 
   full_case_tb_R:
     - what: case
@@ -1744,10 +1772,26 @@ cases:
     - what: case
       name: bottom_case_R
       operation: add
-    - what: case
-      name: cover_case_tb_R
+    - what: outline
+      name: cover_tb_R
+      extrude: cover_z - wall_z
       shift: [0, 0, wall_z]
       operation: add
+    - what: outline
+      name: cover_tb_cut_R
+      extrude: cover_z - wall_z
+      shift: [0, 0, wall_z]
+      operation: subtract
+    - what: outline
+      name: trackball_screw_holes_R
+      extrude: cover_z - wall_z
+      shift: [0, 0, wall_z]
+      operation: subtract
+    - what: outline
+      name: cover_mount_holes_tb_R
+      extrude: cover_z - wall_z
+      shift: [0, 0, wall_z]
+      operation: subtract
 
   full_case:
     - what: case
