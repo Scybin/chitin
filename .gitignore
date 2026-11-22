@@ -366,6 +366,7 @@ FodyWeavers.xsd
 .gitmodules
 scyboard.sln
 NOTES.txt
+scripts/
 
 # Ergogen
 package-lock.json
