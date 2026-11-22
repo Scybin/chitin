@@ -35502,6 +35502,7 @@
 		(start 211.3017 85.7963)
 		(end 211.3017 83.6317)
 		(width 0.2)
+		(locked yes)
 		(layer "F.Cu")
 		(net 45)
 		(uuid "5cf25401-d169-4f71-a03b-a8a9f20c26b8")
