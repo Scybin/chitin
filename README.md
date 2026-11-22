@@ -42,6 +42,8 @@ The trackball used in this build is a Pimoroni PIM447 breakout with a Qw/ST conn
 - Open source
 - Hot-swap and semi-modular
 
+**NOTE: Chitin has two case revisions. v1 is the original design, with the mcu cover integrated into the top case. v2 introduces separately printable and removable covers. v2 also adds a permanent roof above the power/reset switch opening.**
+
 <a name="firmware"></a>
 ## 💾 Firmware
 
