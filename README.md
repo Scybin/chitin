@@ -1,6 +1,6 @@
 ﻿# chitin
 
-![chitin](https://github.com/Scybin/chitin/blob/772c60d10595441565a0f650681d6e9988789062/images/chitin.png)
+![chitin](https://github.com/Scybin/chitin/blob/main/images/chitin.png)
 
 ## 📚 Table of Contents
 
