@@ -57,7 +57,7 @@ To get started, I recommend forking my personal repository for chitin here: [zmk
 <a name="parts-list"></a>
 ## 📦 Parts List
 
-The list provided is for the chitin v2 build with the trackball included. If you are building a v1 case, or excluding the trackball, please see review the note below for parts quantity adjustments.
+The list provided is for the chitin v2 build with the trackball included. If you are excluding the trackball from the build, please see review the note below for parts quantity adjustments. I also recommend building with the v2 case files.
 
 *I am not sponsored or affiliated with the vendors linked below. This is where I prefer to purchase my products.*
 
@@ -83,7 +83,7 @@ The list provided is for the chitin v2 build with the trackball included. If you
 | Qwiic Connector           |    1     | JST SH 4-pin Right Angle Connector                                   | [JST SH 4-pin Right Angle Connector (10-pack) - Qwiic Compatible](https://www.adafruit.com/product/4208)               | [KAWEEI TECHNOLOGY 1.0MM WAFER 90 SMT TYPE REEL PACKAGE](https://cdn-shop.adafruit.com/product-files/4208/4208_Kaweei_C13396_diagram.pdf) |
 | Bottom Case               |    2     | 3D printed bottom case                                               | [Case Files Found Here](https://github.com/Scybin/chitin/tree/master/3d/v2)                                            |                                                                                                                                           |
 | Top Case                  |    2     | 3D printed top case (tb case for trackball)                          | [Case Files Found Here](https://github.com/Scybin/chitin/tree/master/3d/v2)                                            |                                                                                                                                           | 
-| Cover Case                |    2     | 3D printed top case (tb case for trackball) - only included in v2    | [Case Files Found Here](https://github.com/Scybin/chitin/tree/master/3d/v2)                                            |                                                                                                                                           | 
+| Cover Case                |    2     | 3D printed top case (tb case for trackball)                          | [Case Files Found Here](https://github.com/Scybin/chitin/tree/master/3d/v2)                                            |                                                                                                                                           | 
 
 **NOTE: The trackball replaces the position of 1 switch from the keyboard layout. If not incorporating a trackball in the build, add 1 quantity to each of the following parts:**
 - Diode
